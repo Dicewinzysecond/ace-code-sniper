@@ -1,4 +1,4 @@
--- XENTRIX CODE SNIPER | auto code redeemer.
+-- AYAM CHIKEN SNIPE | auto code redeemer.
 
 local Config = {
     TargetUserIds = {9398724867, 9006293535}, -- Trusted announcement senders: JumpScare / solo_freezzz.
